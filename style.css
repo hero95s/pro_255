@@ -1,0 +1,134 @@
+body {
+  margin: 0;
+  font-family: 'Cairo', sans-serif;
+  background: #020617;
+  color: white;
+}
+
+.app {
+  display: flex;
+}
+
+/* Sidebar يمين */
+.sidebar {
+  width: 200px;
+  height: 100vh;
+  position: fixed;
+  right: 0;
+  top: 0;
+  background: #020617;
+  padding: 20px;
+  border-left: 1px solid #1e293b;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #94a3b8;
+}
+
+.sidebar li.active {
+  background: #1d4ed8;
+  color: white;
+}
+
+.main {
+  margin-right: 240px;
+  padding: 20px;
+  width: calc(100% - 240px);
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  background: linear-gradient(145deg, #020617, #0f172a);
+  border: 1px solid #1e293b;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+/* Text */
+.big { font-size: 38px; }
+.small { color: #64748b; }
+
+/* layout */
+.row-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* progress */
+.progress {
+  background: #1e293b;
+  height: 10px;
+  border-radius: 10px;
+  margin: 20px 0;
+  overflow: hidden;
+}
+
+.bar {
+  height: 100%;
+  background: #3b82f6;
+}
+
+/* input */
+.input-box {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+}
+
+input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: white;
+  outline: none;
+}
+
+/* buttons */
+button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+.danger {
+  background: red;
+}
+
+/* table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td, th {
+  padding: 12px;
+  border-bottom: 1px solid #1e293b;
+  text-align: center;
+}
+
+.green { color: #22c55e; }
+.red { color: #ef4444; }
